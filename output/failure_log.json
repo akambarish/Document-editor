@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-02-14T19:44:40.917554+00:00",
+    "source_file": "C:\\Users\\ambar\\Document-editor\\input\\boarding-pass-mumbai-dublin.pdf",
+    "file_type": ".pdf",
+    "error_type": "ConversionError",
+    "error_message": "markitdown conversion failed: File conversion failed after 1 attempts:\n - PdfConverter threw MissingDependencyException with message: PdfConverter recognized the input as a potential .pdf file, but the dependencies needed to read .pdf files have not been installed. To resolve this error, include the optional dependency [pdf] or [all] when installing MarkItDown. For example:\n\n* pip install markitdown[pdf]\n* pip install markitdown[all]\n* pip install markitdown[pdf, ...]\n* etc.\n",
+    "copied_to": "C:\\Users\\ambar\\Document-editor\\output\\boarding-pass-mumbai-dublin.pdf"
+  }
+]
