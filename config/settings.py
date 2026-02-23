@@ -256,3 +256,21 @@ SUPPORTED_EXTENSIONS: set[str] = (
 
 APP_TITLE = "Document Editor"
 FAILURE_LOG_FILENAME = "failure_log.json"
+
+# ---------------------------------------------------------------------------
+# LLM provider configuration  (used by the Document Analyzer feature)
+# ---------------------------------------------------------------------------
+
+LLM_PROVIDERS: dict[str, list[str]] = {
+    "OpenAI": ["gpt-4o", "gpt-4-turbo", "gpt-3.5-turbo"],
+    "Anthropic": ["claude-sonnet-4-20250514", "claude-3-5-haiku-20241022"],
+    "Google Gemini": ["gemini-1.5-pro", "gemini-1.5-flash"],
+    "Ollama": [],  # user enters model name manually
+}
+
+DEFAULT_SYSTEM_PROMPT = (
+    "You are a document analysis assistant. The user will provide the content "
+    "of a document along with instructions on what to extract, analyze, or "
+    "answer. Follow the user's instructions precisely. Produce your output in "
+    "well-structured Markdown format unless the user specifies otherwise."
+)

@@ -29,6 +29,7 @@ page = st.sidebar.radio(
     options=[
         "Convert to Markdown",
         "File Type Scanner",
+        "Document Analyzer",
     ],
     index=0,
     label_visibility="collapsed",
@@ -47,3 +48,6 @@ if page == "Convert to Markdown":
 elif page == "File Type Scanner":
     from ui.pages.scan_page import render as render_scan
     render_scan()
+elif page == "Document Analyzer":
+    from ui.pages.analyze_page import render as render_analyze
+    render_analyze()
