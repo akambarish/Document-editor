@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MD File Converter</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="logo">
+        <span class="logo-icon">&#9998;</span>
+        <span class="logo-text">MD File Converter</span>
+      </div>
+      <span class="version">v1.0</span>
+    </div>
+  </header>
+
+  <div class="app-layout">
+
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <h3 class="sidebar-title">Supported Formats</h3>
+      <div class="sidebar-formats" id="sidebarFormats">
+        <p class="sidebar-loading">Loading&hellip;</p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <section class="hero">
+        <h2>Convert Files to Markdown</h2>
+        <p>Upload your files and download them converted to <code>.md</code> format.</p>
+      </section>
+
+      <!-- Drop Zone -->
+      <div class="dropzone" id="dropzone">
+        <input type="file" id="fileInput" multiple hidden />
+        <div class="dropzone-prompt">
+          <span class="dropzone-icon">&#128193;</span>
+          <p class="dropzone-text">Drag &amp; drop files here, or <button type="button" class="browse-btn" id="browseBtn">browse</button></p>
+          <p class="dropzone-hint">Select one or more files to convert</p>
+        </div>
+      </div>
+
+      <!-- Selected files list -->
+      <div class="file-list hidden" id="fileList">
+        <div class="file-list-header">
+          <span id="fileCount">0 files selected</span>
+          <button type="button" class="clear-btn" id="clearBtn">Clear all</button>
+        </div>
+        <ul id="fileNames"></ul>
+      </div>
+
+      <!-- Convert button -->
+      <button type="button" class="btn-primary hidden" id="submitBtn">Convert to Markdown</button>
+
+      <!-- Results -->
+      <section class="results hidden" id="results">
+        <h2>Results</h2>
+        <div class="metrics" id="metrics"></div>
+        <a class="btn-download hidden" id="downloadBtn" href="#">Download All (.zip)</a>
+        <details class="details-block">
+          <summary>Per-File Details</summary>
+          <div id="detailsList" class="details-list"></div>
+        </details>
+      </section>
+
+      <div class="error hidden" id="errorBox"></div>
+    </main>
+
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
